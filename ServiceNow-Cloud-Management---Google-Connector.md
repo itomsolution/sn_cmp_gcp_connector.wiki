@@ -38,6 +38,14 @@ CreateSnapshotFromDisk: https://cloud.google.com/compute/docs/reference/rest/v1/
 ResizeDisk: https://cloud.google.com/compute/docs/reference/rest/v1/disks/resize 
 
 ## Discovery:
+ListRegions
+ListAvailabilityZones
+ListImages
+ListHardwareTypes
+ListNetwork
+ListSubnet
+ListNodes
+
 
  
 

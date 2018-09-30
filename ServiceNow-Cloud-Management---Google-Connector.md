@@ -1,5 +1,6 @@
 # Abbreviations
 GCP: Google Cloud Platform
+
 CMP: Cloud Management Platform (ServiceNow)
   
 # Overview

@@ -17,6 +17,29 @@ Project Id (project_id)
 
 # API Overview
 
+## Compute
+CreateNode: https://cloud.google.com/compute/docs/reference/rest/v1/instances/insert
+GetSingleNode: https://cloud.google.com/compute/docs/reference/rest/v1/instances/get
+StartNode: https://cloud.google.com/compute/docs/reference/rest/v1/instances/start
+StopNode: https://cloud.google.com/compute/docs/reference/rest/v1/instances/stop
+DeleteNode: https://cloud.google.com/compute/docs/reference/rest/v1/instances/delete
+
+## Network: 
+CreateNetwork: https://cloud.google.com/compute/docs/reference/rest/v1/networks/insert
+DeleteNetwork: https://cloud.google.com/compute/docs/reference/rest/v1/networks/delete
+GetNetwork: https://cloud.google.com/compute/docs/reference/rest/v1/networks/get
+
+## Storage:
+CreateDisk: https://cloud.google.com/compute/docs/reference/rest/v1/disks/insert
+DeleteDisk: https://cloud.google.com/compute/docs/reference/rest/v1/disks/delete
+GetDisk: https://cloud.google.com/compute/docs/reference/rest/v1/disks/get
+CreateSnapshotFromDisk: https://cloud.google.com/compute/docs/reference/rest/v1/disks/createSnapshot
+ResizeDisk: https://cloud.google.com/compute/docs/reference/rest/v1/disks/resize 
+
+## Discovery:
+
+ 
+
 
 
   
